@@ -1,0 +1,2 @@
+Hola, mi nombre es Marco, soy estudiante en el IES Jacaranda y estoy haciendo mi
+primera práctica de Git en la fecha 1/12/2026.
